@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="keyman" size="10.000000 9.025424" />
+    <ImageTarget name="keyobject" size="10.000000 6.654545" />
+    <ImageTarget name="door" size="10.000000 10.000000" />
+    <ImageTarget name="mbg" size="10.000000 12.671517" />
+  </Tracking>
+</QCARConfig>
